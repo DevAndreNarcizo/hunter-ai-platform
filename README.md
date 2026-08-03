@@ -1,5 +1,7 @@
 # HunterAI Platform
 
+[English](README.md) | [Português](README.pt-BR.md)
+
 B2B lead acquisition, qualification and outreach platform designed as an evolvable SaaS architecture.
 
 > This public repository is a sanitized engineering case study. Operational configuration,
